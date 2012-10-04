@@ -2,7 +2,7 @@
 
 This page will serve as your main reference in developing themes that extends the functionalities of the Aqua Page Builder.
 
-## Blocks API
+## Block API
 
 If you're familiar with the Widgets API, then adding a custom block should be a walk in the park.
 
@@ -12,6 +12,30 @@ Adding a custom block consists of two steps:
 1. register the block using aq_register_block($classname)
 
 ### Extending the AQ_Block class
+
+The basic structure:
+```
+class My_Custom_Block extends AQ_Block {
+
+	public function __construct() {
+		// block actual processes
+	}
+
+ 	public function form( $instance ) {
+		// outputs the options form on admin
+	}
+
+	public function update( $new_instance, $old_instance ) {
+		// processes block options to be saved
+	}
+
+	public function block( $instance ) {
+		// outputs the content of the block
+	}
+
+}
+register_widget( 'My_Widget' );
+```
 
 It would be much easier to explain this with a code example:
 
@@ -66,9 +90,5 @@ class AQ_Text_Block extends AQ_Block {
 ## Registering the block
 
 ```
-//register custom blocks
-function my_register_custom_blocks() {
-	aq_register_block('AQ_Text_Block');
-}
-add_action('aq_page_builder_init', 'aq_register_default_blocks');
+aq_register_block('AQ_Text_Block');
 ```
