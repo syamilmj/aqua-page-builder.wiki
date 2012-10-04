@@ -1,7 +1,3 @@
-# Aqua Page Builder API
-
-This page will serve as your main reference in developing themes that extends the functionalities of the Aqua Page Builder.
-
 ## Block API
 
 If you're familiar with the Widgets API, then adding a custom block should be a walk in the park.
