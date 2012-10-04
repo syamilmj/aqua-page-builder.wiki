@@ -1,5 +1,3 @@
-## Block API
-
 If you're familiar with the Widgets API, then adding a custom block should be a walk in the park.
 
 Adding a custom block consists of two steps:
