@@ -4,7 +4,7 @@ This wiki page is still under construction. More content will added/updated late
 
 ## Content
 
-Installation
-How to use
-Configurations
-[Block API](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Block-API)
+* Installation
+* How to use
+* Configurations
+* [Block API](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Block-API)
