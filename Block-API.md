@@ -2,36 +2,46 @@ If you're familiar with the Widgets API, then adding a custom block should be a 
 
 Adding a custom block consists of two steps:
 
-1. extends the AQ_Block class
-1. register the block using aq_register_block($classname)
+1. Extends the AQ_Block class
+1. Register the block using aq_register_block($classname)
 
-### Extending the AQ_Block class
+### 1. Extending the AQ_Block class
 
 The basic structure:
 ```
 class My_Custom_Block extends AQ_Block {
 
-	public function __construct() {
+	function __construct() {
 		// block actual processes
 	}
 
- 	public function form( $instance ) {
+ 	function form( $instance ) {
 		// outputs the options form on admin
 	}
 
-	public function update( $new_instance, $old_instance ) {
+	function update( $new_instance, $old_instance ) {
 		// processes block options to be saved
 	}
 
-	public function block( $instance ) {
+	function block( $instance ) {
 		// outputs the content of the block
 	}
 
 }
-register_widget( 'My_Widget' );
+register_widget( 'My_Custom_Block' );
 ```
 
-It would be much easier to explain this with a code example:
+
+
+## 2. Registering the block
+
+```
+aq_register_block('AQ_Text_Block');
+```
+
+## Example:
+
+It would be much easier to explain this with a code example. Below is how I added the default text block:
 
 ```
 /** A simple text block **/
@@ -79,10 +89,11 @@ class AQ_Text_Block extends AQ_Block {
 	}
 	
 }
-```
-
-## Registering the block
-
-```
 aq_register_block('AQ_Text_Block');
 ```
+
+A few things to note here:
+
+* The parent::_construct() function is required in the __construct() function of your custom block. The $block_options array is optional.
+
+* For the form, use the get_field_id('option_id') and get_field_name('option_id') for the id & name HTML attributes respectively.
