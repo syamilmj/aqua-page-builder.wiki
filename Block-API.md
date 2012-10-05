@@ -92,8 +92,8 @@ class AQ_Text_Block extends AQ_Block {
 aq_register_block('AQ_Text_Block');
 ```
 
-A few things to note here:
+### Additional Notes
 
-* The parent::_construct() function is required in the __construct() function of your custom block. The $block_options array is optional.
+* The `parent::_construct()` function is required in the `__construct()` function of your custom block. The `$block_options` array is optional.
 
-* For the form, use the get_field_id('option_id') and get_field_name('option_id') for the id & name HTML attributes respectively.
+* For the form, use the `get_field_id('option_id')` and `get_field_name('option_id')` for the id & name HTML attributes respectively.
