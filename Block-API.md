@@ -28,7 +28,6 @@ class My_Custom_Block extends AQ_Block {
 	}
 
 }
-register_widget( 'My_Custom_Block' );
 ```
 
 
