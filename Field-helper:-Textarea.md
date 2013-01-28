@@ -1,15 +1,14 @@
-### Description
+## Description
 
 Return HTML textarea string, with appropriate class, type, name, id and values.
 
-### Usage
+## Usage
 
 ```
 aq_field_textarea($field_id, $block_id, $text, $size);
 ```
 
-  
-### Parameters
+## Parameters
 
 **$field_id**  
 (string)(required) The field id e.g. 'title'
@@ -24,12 +23,12 @@ aq_field_textarea($field_id, $block_id, $text, $size);
 (string)(optional) The size of the textarea. Accepted parameters - `min`, `small` or `full`  
 Default: 'full'
   
-### Return
+## Return
 
 Return HTML textarea string
 
   
-### Example
+## Example
 
 ```
 <?php echo aq_field_texarea('content', $block_id, $content, $size = 'full') ?>
@@ -38,9 +37,9 @@ Return HTML textarea string
 This will display a textarea
 
   
-### Notes
+## Notes
 
   
-### Changelog
+## Changelog
 
 Since 1.0
