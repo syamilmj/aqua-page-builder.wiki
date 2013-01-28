@@ -2,8 +2,8 @@ Aqua Page Builder includes some basic form field helper functions so that you ca
 
 Included Form Fields:
 
-* Input
-* Textarea
+* [Input](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Field-helper:-Input)
+* [Textarea](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Field-helper:-Textarea)
 * Select
 * Multiselect
 * Checkbox
