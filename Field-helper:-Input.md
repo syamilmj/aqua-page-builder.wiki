@@ -1,4 +1,4 @@
-1. ### Description
+### Description
 
 Return HTML text input, with appropriate class, type, name, id and values.
 
