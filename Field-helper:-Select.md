@@ -2,7 +2,7 @@
 
 Return HTML select, with appropriate class, type, name, id and values.
 
-### Usage
+## Usage
 
 ```
 aq_field_select($field_id, $block_id, $options, $selected);
