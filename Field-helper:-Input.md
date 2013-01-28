@@ -2,11 +2,11 @@
 
 Return HTML text input, with appropriate class, type, name, id and values.
 
-  
-  
 ### Usage
 
-`aq_field_input($field_id, $block_id, $input, $size, $type);`
+```
+aq_field_input($field_id, $block_id, $input, $size, $type);
+```
 
   
 ### Parameters
@@ -36,7 +36,9 @@ Return HTML input string
   
 ### Example
 
-`<?php echo aq_field_input('title', $block_id, $title, $size = 'full', $type='text') ?>`
+```
+<?php echo aq_field_input('title', $block_id, $title, $size = 'full', $type='text') ?>
+```
 
 This will display a text input
 
