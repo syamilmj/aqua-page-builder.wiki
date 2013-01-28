@@ -1,40 +1,37 @@
-### Description
+1. ### Description
 
 Return HTML text input, with appropriate class, type, name, id and values.
+
 
 ### Usage
 
 `aq_field_input($field_id, $block_id, $input, $size, $type);`
 
+
 ### Parameters
 
 **$field_id**
-
 (string)(required) The field id e.g. 'title'
 
 **$block_id**
-
 (string)(required) The id of the block. You usually get this from the $instance variable of the block.
 
 **$input**
-
 (mixed)(required) This is the value that is saved by the block using the given $field_id you've provided, e.g. $title (extracted from $instance)
 
 **$size**
-
 (string)(optional) The size of the input. Accepted parameters - `min`, `small` or `full`
-
 Default: 'full'
 
 **$type**
-
 (string)(optional) HTML input type. Accepted parameters - `text`, `number`
-
 Default: 'text'
+
 
 ### Return
 
-Return HTML input string.
+Return HTML input string
+
 
 ### Example
 
@@ -42,9 +39,11 @@ Return HTML input string.
 
 This will display a text input
 
+
 ### Notes
 
 Do not use this function to display a checkbox, use `aq_field_checkbox()` field helper instead.
+
 
 ### Changelog
 
