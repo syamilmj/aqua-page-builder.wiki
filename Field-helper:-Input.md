@@ -8,10 +8,10 @@ Return HTML text input, with appropriate class, type, name, id and values.
 
 ### Parameters
 
-**$field_id**
+* **$field_id**
 (string)(required) The field id e.g. 'title'
 
-**$block_id**
+* **$block_id**
 (string)(required) The id of the block. You usually get this from the $instance variable of the block.
 
 **$input**
