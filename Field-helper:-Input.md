@@ -1,15 +1,14 @@
-### Description
+## Description
 
 Return HTML text input, with appropriate class, type, name, id and values.
 
-### Usage
+## Usage
 
 ```
 aq_field_input($field_id, $block_id, $input, $size, $type);
 ```
 
-  
-### Parameters
+## Parameters
 
 **$field_id**  
 (string)(required) The field id e.g. 'title'
@@ -29,12 +28,12 @@ Default: 'full'
 Default: 'text'
 
   
-### Return
+## Return
 
 Return HTML input string
 
   
-### Example
+## Example
 
 ```
 <?php echo aq_field_input('title', $block_id, $title, $size = 'full', $type='text') ?>
@@ -43,11 +42,11 @@ Return HTML input string
 This will display a text input
 
   
-### Notes
+## Notes
 
 Do not use this function to display a checkbox, use `aq_field_checkbox()` field helper instead.
 
   
-### Changelog
+## Changelog
 
 Since 1.0
