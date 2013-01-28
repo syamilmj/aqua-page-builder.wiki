@@ -21,7 +21,7 @@ aq_field_select($field_id, $block_id, $options, $selected);
 (array)(required) Associative array of options
 
 **$selected**  
-(array)(required) The selected array of values saved by the block, extracted from $instance
+(string)(required) The selected value saved by the block, extracted from $instance
 
   
 ### Return
@@ -35,8 +35,8 @@ Return HTML select string, with appropriate values selected
 <?php 
 
 $my_options = array (
-   'one' => 'One',
-   'two' => 'Two'
+   'one' => 'My Pony',
+   'two' => 'His Pony'
 );
 
 echo aq_field_select('categories', $block_id, $my_options, $categories);
@@ -44,7 +44,7 @@ echo aq_field_select('categories', $block_id, $my_options, $categories);
  ?>
 ```
 
-This will display a select input
+This will display a select input. When the user selected e.g. `My Pony`, then the block will save the "key" value i.e. `one`. Remember that when you're using this value on the front end.
 
   
 ### Notes
