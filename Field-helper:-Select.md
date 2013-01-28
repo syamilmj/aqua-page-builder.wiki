@@ -1,4 +1,4 @@
-### Description
+## Description
 
 Return HTML select, with appropriate class, type, name, id and values.
 
@@ -9,7 +9,7 @@ aq_field_select($field_id, $block_id, $options, $selected);
 ```
 
   
-### Parameters
+## Parameters
 
 **$field_id**  
 (string)(required) The field id e.g. 'categories'
@@ -24,12 +24,12 @@ aq_field_select($field_id, $block_id, $options, $selected);
 (string)(required) The selected value saved by the block, extracted from $instance
 
   
-### Return
+## Return
 
 Return HTML select string, with appropriate values selected
 
   
-### Example
+## Example
 
 ```
 <?php 
@@ -47,9 +47,9 @@ echo aq_field_select('categories', $block_id, $my_options, $categories);
 This will display a select input. When the user selected e.g. `My Pony`, then the block will save the "key" value i.e. `one`. Remember that when you're using this value on the front end.
 
   
-### Notes
+## Notes
 
   
-### Changelog
+## Changelog
 
 Since 1.0
