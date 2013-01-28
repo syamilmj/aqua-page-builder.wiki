@@ -4,7 +4,7 @@ Included Form Fields:
 
 * [Input](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Field-helper:-Input)
 * [Textarea](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Field-helper:-Textarea)
-* Select
+* [Select](https://github.com/sy4mil/Aqua-Page-Builder/wiki/Field-helper:-Select)
 * Multiselect
 * Checkbox
 * Multicheckbox
