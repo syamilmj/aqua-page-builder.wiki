@@ -2,6 +2,8 @@ This page will serve as your main reference in developing themes that extends th
 
 This wiki page is still under construction. More content will added/updated later.
 
+---
+
 ## Content
 
 * Installation
